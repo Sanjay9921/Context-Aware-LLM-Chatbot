@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.log
+*.sqlite3
+
+# Env
+.env
+.venv/
+venv/
+.env.*
+
+# IDE
+.idea/
+.vscode/
+.DS_Store
+
+# Data (regenerate)
+groq_rag_db/
+data/uploads/
+tests/tmp_db/
+
+# Tests
+.pytest_cache/
+.mypy_cache/
+.coverage
